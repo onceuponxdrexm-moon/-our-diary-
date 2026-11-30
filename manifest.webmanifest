@@ -1,0 +1,12 @@
+{
+  "name": "교환 일지",
+  "short_name": "교환 일지",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "555555",
+  "icons": [
+    { "src": "icon.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-1.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
